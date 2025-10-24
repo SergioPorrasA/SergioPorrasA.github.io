@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    width: 100%;
+    height: 100vh;
+    background-color: #EFEEF3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.texto{
+    width: 40%;
+    height: 80%;
+    background-color: #277EFF;
+    color: white;
+    margin: 70px 0 70px 70px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    padding: 170px;
+    position: relative;
+}
+.texto p{
+    padding: 50px 0 40px 0;
+}
+.texto h1{
+    text-decoration: underline;
+    text-underline-offset: 15px;
+}
+.boton1{
+    width: 110px;
+    height: 35px;
+    background-color: #277EFF;
+    color:#EFEEF3;
+    border-radius: 20px;
+    cursor: pointer;
+    border: 2px solid white;
+}
+
+
+.contenido{
+    width: 40%;
+    height: 80%;
+    background-color: white;
+    margin: 70px 70px 70px 0;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding: 150px 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.contenido h1{
+    color: #707070;
+    padding: 30px;
+    
+}
+.contenido h1{
+    text-decoration: underline solid #277EFF;
+    text-underline-offset: 15px;
+}
+
+.datos{
+    color: black;
+    width: 210px;
+    height: 32px;
+    font-weight: bold; 
+    display: block;
+    margin: 30px 0;
+    border: none;
+    border-bottom: 2px solid;
+    outline: none;
+}
+.datos::placeholder {
+    color: #D4D4D4; 
+}
+
+.boton2{
+    width: 210px;
+    height: 35px;
+    background-color: #277EFF;
+    font-weight: bold;
+    color:#EFEEF3;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+div.texto .circulo{
+    width: 150px;
+    height: 150px;
+    background-left-color: #277EFF;
+    border-radius: 75px;
+    position: absolute;
+    bottom: 90px;
+    right: -70px;
+    border: 35px solid rgb(255, 255, 255);
+}
+
+div.contenido .circulo2{
+    width: 150px;
+    height: 150px;
+    background-left-color: #EFEEF3;
+    border-radius: 50px;
+    transform: rotate(45deg);
+    position: absolute;
+    top: 90px;
+    right: -70px;
+    border: 35px solid #EFEEF3;
+}
+
+
